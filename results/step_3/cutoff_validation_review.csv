@@ -1,0 +1,8 @@
+check,items,status
+ranking_records,144,reviewed
+ranking_group_integrity,12,pass
+cross_method_label_consistency,6,pass
+profile_cutoff_metric_rows,36,pass
+aggregate_cutoff_metric_rows,6,pass
+baseline_metric_rows,12,pass
+maximum_absolute_metric_difference,4.829505684256219e-10,pass
