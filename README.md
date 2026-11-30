@@ -74,3 +74,7 @@ Run `python src/run_week3_evidence.py` from the repository root to recreate the 
 ## Step 3 ranking diagnostics
 
 The frozen rankings are compared at K=1, 3 and 5. Structured NDCG is higher at all three cutoffs; precision and recall improve at K=5, while macro recall decreases at K=3. See [progress report](docs/step_3/progress_report.md) and [cutoff summary](results/step_3/cutoff_summary.csv). The new audit and regression tests are committed; Python execution remains pending.
+
+### Cutoff validation review
+
+Independent JavaScript recomputation verified 144 ranking records, 12 ranking groups, six cross-method label checks and all saved cutoff and baseline metric rows within 1e-8. Python execution remains pending. See [validation review](docs/step_3/validation_execution_review.md) and [validation evidence](results/step_3/cutoff_validation_review.csv).
