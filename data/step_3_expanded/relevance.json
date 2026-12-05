@@ -1,0 +1,434 @@
+[
+  {
+    "student_id": "S07",
+    "opportunity_id": "O13",
+    "grade": 1,
+    "rationale": "Demonstrated java and git; all listed skills covered; field differs; type aligned; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O14",
+    "grade": 2,
+    "rationale": "Demonstrated python and git; all listed skills covered; field aligned; type aligned; mode aligned. Strong overall scenario fit."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O15",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing sql and excel; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O16",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing statistics and excel; field aligned; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O17",
+    "grade": 1,
+    "rationale": "Demonstrated git; missing sql; field differs; type aligned; mode differs. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O18",
+    "grade": 1,
+    "rationale": "Demonstrated python and git; all listed skills covered; field differs; type aligned; mode differs. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O19",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing linux and security; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O20",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing networking and security; field differs; type aligned; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O21",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing excel and sql; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O22",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing requirements and powerbi; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O23",
+    "grade": 1,
+    "rationale": "Demonstrated python; missing statistics; field aligned; type differs; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S07",
+    "opportunity_id": "O24",
+    "grade": 0,
+    "rationale": "Demonstrated python; missing sql; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O13",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing java and git; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O14",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing python and git; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O15",
+    "grade": 2,
+    "rationale": "Demonstrated sql and excel; all listed skills covered; field aligned; type aligned; mode aligned. Strong overall scenario fit."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O16",
+    "grade": 1,
+    "rationale": "Demonstrated statistics and excel; all listed skills covered; field differs; type aligned; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O17",
+    "grade": 0,
+    "rationale": "Demonstrated sql; missing git; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O18",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing python and git; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O19",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing linux and security; field differs; type aligned; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O20",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing networking and security; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O21",
+    "grade": 1,
+    "rationale": "Demonstrated excel and sql; all listed skills covered; field differs; type aligned; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O22",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing requirements and powerbi; field differs; type aligned; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O23",
+    "grade": 1,
+    "rationale": "Demonstrated statistics; missing python; field differs; type aligned; mode differs. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S08",
+    "opportunity_id": "O24",
+    "grade": 1,
+    "rationale": "Demonstrated sql; missing python; field differs; type aligned; mode differs. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O13",
+    "grade": 1,
+    "rationale": "Demonstrated git; missing java; field aligned; type aligned; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O14",
+    "grade": 1,
+    "rationale": "Demonstrated python and git; all listed skills covered; field differs; type aligned; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O15",
+    "grade": 0,
+    "rationale": "Demonstrated sql; missing excel; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O16",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing statistics and excel; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O17",
+    "grade": 2,
+    "rationale": "Demonstrated sql and git; all listed skills covered; field aligned; type aligned; mode aligned. Strong overall scenario fit."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O18",
+    "grade": 2,
+    "rationale": "Demonstrated python and git; all listed skills covered; field aligned; type aligned; mode aligned. Strong overall scenario fit."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O19",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing linux and security; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O20",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing networking and security; field differs; type aligned; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O21",
+    "grade": 0,
+    "rationale": "Demonstrated sql; missing excel; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O22",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing requirements and powerbi; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O23",
+    "grade": 0,
+    "rationale": "Demonstrated python; missing statistics; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S09",
+    "opportunity_id": "O24",
+    "grade": 1,
+    "rationale": "Demonstrated python and sql; all listed skills covered; field differs; type differs; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O13",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing java and git; field differs; type aligned; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O14",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing python and git; field differs; type aligned; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O15",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing sql and excel; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O16",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing statistics and excel; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O17",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing sql and git; field differs; type aligned; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O18",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing python and git; field differs; type aligned; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O19",
+    "grade": 1,
+    "rationale": "Demonstrated linux and security; all listed skills covered; field aligned; type differs; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O20",
+    "grade": 1,
+    "rationale": "Demonstrated networking and security; all listed skills covered; field aligned; type aligned; mode differs. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O21",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing excel and sql; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O22",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing requirements and powerbi; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O23",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing python and statistics; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S10",
+    "opportunity_id": "O24",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing python and sql; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O13",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing java and git; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O14",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing python and git; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O15",
+    "grade": 1,
+    "rationale": "Demonstrated excel; missing sql; field differs; type aligned; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O16",
+    "grade": 1,
+    "rationale": "Demonstrated excel; missing statistics; field differs; type aligned; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O17",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing sql and git; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O18",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing python and git; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O19",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing linux and security; field differs; type aligned; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O20",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing networking and security; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O21",
+    "grade": 1,
+    "rationale": "Demonstrated excel; missing sql; field aligned; type aligned; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O22",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing requirements and powerbi; field aligned; type aligned; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O23",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing python and statistics; field differs; type aligned; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S11",
+    "opportunity_id": "O24",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing python and sql; field differs; type aligned; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O13",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing java and git; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O14",
+    "grade": 0,
+    "rationale": "Demonstrated python; missing git; field differs; type differs; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O15",
+    "grade": 1,
+    "rationale": "Demonstrated sql and excel; all listed skills covered; field differs; type aligned; mode differs. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O16",
+    "grade": 1,
+    "rationale": "Demonstrated statistics and excel; all listed skills covered; field differs; type aligned; mode differs. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O17",
+    "grade": 0,
+    "rationale": "Demonstrated sql; missing git; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O18",
+    "grade": 0,
+    "rationale": "Demonstrated python; missing git; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O19",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing linux and security; field differs; type aligned; mode aligned. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O20",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing networking and security; field differs; type differs; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O21",
+    "grade": 1,
+    "rationale": "Demonstrated excel and sql; all listed skills covered; field differs; type aligned; mode differs. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O22",
+    "grade": 0,
+    "rationale": "No listed required skills demonstrated; missing requirements and powerbi; field differs; type aligned; mode differs. Insufficient overall fit for this constructed scenario."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O23",
+    "grade": 1,
+    "rationale": "Demonstrated python and statistics; all listed skills covered; field differs; type aligned; mode aligned. Partial or transferable fit with limitations."
+  },
+  {
+    "student_id": "S12",
+    "opportunity_id": "O24",
+    "grade": 2,
+    "rationale": "Demonstrated python and sql; all listed skills covered; field aligned; type aligned; mode aligned. Strong overall scenario fit."
+  }
+]
