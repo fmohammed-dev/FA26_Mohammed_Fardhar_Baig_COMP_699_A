@@ -78,3 +78,9 @@ The frozen rankings are compared at K=1, 3 and 5. Structured NDCG is higher at a
 ### Cutoff validation review
 
 Independent JavaScript recomputation verified 144 ranking records, 12 ranking groups, six cross-method label checks and all saved cutoff and baseline metric rows within 1e-8. Python execution remains pending. See [validation review](docs/step_3/validation_execution_review.md) and [validation evidence](results/step_3/cutoff_validation_review.csv).
+
+## Expanded benchmark
+
+The expanded diagnostic benchmark contains six additional fictional graduate profiles, twelve opportunities and 72 graded pairs with rationales. Structural validation confirmed complete unique pair coverage and valid grades. The separate manifest freezes input hashes and the original scoring protocol before evaluation. Independent relevance review, Python regression execution and expanded ranking experiments remain pending.
+
+See [benchmark design](docs/step_3/expanded_benchmark_design.md) and [manifest](data/step_3_expanded/manifest.json).
