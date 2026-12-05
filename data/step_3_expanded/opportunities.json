@@ -1,0 +1,158 @@
+[
+  {
+    "opportunity_id": "O13",
+    "title": "Software internship",
+    "required_skills": [
+      "java",
+      "git"
+    ],
+    "accepted_fields": [
+      "computer_science"
+    ],
+    "type": "internship",
+    "mode": "remote"
+  },
+  {
+    "opportunity_id": "O14",
+    "title": "Financial automation internship",
+    "required_skills": [
+      "python",
+      "git"
+    ],
+    "accepted_fields": [
+      "finance"
+    ],
+    "type": "internship",
+    "mode": "remote"
+  },
+  {
+    "opportunity_id": "O15",
+    "title": "Clinical reporting analyst",
+    "required_skills": [
+      "sql",
+      "excel"
+    ],
+    "accepted_fields": [
+      "health_informatics"
+    ],
+    "type": "full_time",
+    "mode": "hybrid"
+  },
+  {
+    "opportunity_id": "O16",
+    "title": "Risk reporting analyst",
+    "required_skills": [
+      "statistics",
+      "excel"
+    ],
+    "accepted_fields": [
+      "finance"
+    ],
+    "type": "full_time",
+    "mode": "hybrid"
+  },
+  {
+    "opportunity_id": "O17",
+    "title": "Database internship",
+    "required_skills": [
+      "sql",
+      "git"
+    ],
+    "accepted_fields": [
+      "computer_science"
+    ],
+    "type": "internship",
+    "mode": "onsite"
+  },
+  {
+    "opportunity_id": "O18",
+    "title": "Backend internship",
+    "required_skills": [
+      "python",
+      "git"
+    ],
+    "accepted_fields": [
+      "computer_science"
+    ],
+    "type": "internship",
+    "mode": "hybrid"
+  },
+  {
+    "opportunity_id": "O19",
+    "title": "Security operations analyst",
+    "required_skills": [
+      "linux",
+      "security"
+    ],
+    "accepted_fields": [
+      "cybersecurity"
+    ],
+    "type": "full_time",
+    "mode": "remote"
+  },
+  {
+    "opportunity_id": "O20",
+    "title": "Network security internship",
+    "required_skills": [
+      "networking",
+      "security"
+    ],
+    "accepted_fields": [
+      "cybersecurity"
+    ],
+    "type": "internship",
+    "mode": "onsite"
+  },
+  {
+    "opportunity_id": "O21",
+    "title": "Business reporting analyst",
+    "required_skills": [
+      "excel",
+      "sql"
+    ],
+    "accepted_fields": [
+      "business_analytics"
+    ],
+    "type": "full_time",
+    "mode": "hybrid"
+  },
+  {
+    "opportunity_id": "O22",
+    "title": "Business process analyst",
+    "required_skills": [
+      "requirements",
+      "powerbi"
+    ],
+    "accepted_fields": [
+      "business_analytics"
+    ],
+    "type": "full_time",
+    "mode": "hybrid"
+  },
+  {
+    "opportunity_id": "O23",
+    "title": "Quantitative finance analyst",
+    "required_skills": [
+      "python",
+      "statistics"
+    ],
+    "accepted_fields": [
+      "finance"
+    ],
+    "type": "full_time",
+    "mode": "remote"
+  },
+  {
+    "opportunity_id": "O24",
+    "title": "Data quality analyst",
+    "required_skills": [
+      "python",
+      "sql"
+    ],
+    "accepted_fields": [
+      "data_science"
+    ],
+    "type": "full_time",
+    "mode": "remote"
+  }
+]
