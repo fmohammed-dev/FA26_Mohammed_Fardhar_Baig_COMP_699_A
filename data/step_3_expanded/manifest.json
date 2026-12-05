@@ -1,0 +1,46 @@
+{
+  "provenance": "Fictional diagnostic scenarios; author-assigned grades, no independent review.",
+  "sha256": {
+    "profiles.json": "fe0f3a21c8ca3890aa2a57f8c44cdc744702a3e4ca2102414da953bdb4ed3213",
+    "opportunities.json": "1a080c45ae0d85bfc2ec0eba42cdcee62667e3c924c26ed60bee5ea13cb8d80d",
+    "relevance.json": "a33a89bb80fabba06b9657d05871d305ad51a13e9570af8fa33dc57125723f5d"
+  },
+  "counts": {
+    "profiles": 6,
+    "opportunities": 12,
+    "pairs": 72,
+    "grades": {
+      "0": 47,
+      "1": 20,
+      "2": 5
+    }
+  },
+  "protocol": {
+    "development": "data/synthetic",
+    "evaluation": "data/step_3_expanded",
+    "methods": [
+      "skill_only",
+      "structured"
+    ],
+    "weights": {
+      "skills": 0.6,
+      "field": 0.25,
+      "preferences": 0.15
+    },
+    "primary_k": 3,
+    "secondary_k": [
+      1,
+      5
+    ],
+    "metrics": [
+      "precision",
+      "recall",
+      "graded NDCG"
+    ],
+    "relevance_threshold": 1,
+    "tie_break": "opportunity_id ascending",
+    "tuning": "development only",
+    "preferences": "soft; all three modes represent unrestricted mode preference, not missing data",
+    "status": "frozen for initial scoring; execution pending"
+  }
+}
