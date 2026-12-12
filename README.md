@@ -84,3 +84,26 @@ Independent JavaScript recomputation verified 144 ranking records, 12 ranking gr
 The expanded diagnostic benchmark contains six additional fictional graduate profiles, twelve opportunities and 72 graded pairs with rationales. Structural validation confirmed complete unique pair coverage and valid grades. The separate manifest freezes input hashes and the original scoring protocol before evaluation. Independent relevance review, Python regression execution and expanded ranking experiments remain pending.
 
 See [benchmark design](docs/step_3/expanded_benchmark_design.md) and [manifest](data/step_3_expanded/manifest.json).
+
+## Final research evidence and closure
+
+This section supersedes earlier pending-status notes. The expanded benchmark was evaluated independently in JavaScript using the original scoring rules and fixed weights. The reusable Python evaluator is available, but fresh Python execution and runtime fingerprint verification remain unconfirmed.
+
+| Method | Expanded Precision@3 | Expanded NDCG@3 |
+|---|---:|---:|
+| Skill only | 0.944444 | 0.858621 |
+| Structured | 0.944444 | 1.000000 |
+
+Structured NDCG@3 improves for three profiles and ties for three. At K=5, macro precision increases from 0.800000 to 0.833333 and recall from 0.966667 to 1.000000. Perfect NDCG is relative to author-assigned synthetic judgments, not evidence of perfect real-world recommendations. Independent relevance review and development weight sensitivity remain incomplete.
+
+## Research appendix references
+
+- **A — Reproduction:** Run the original commands above and `python src/run_step3_expanded.py` from the repository root in a separate checkout. The expanded evaluator verifies input fingerprints and writes profile-level metrics. Fresh execution is pending.
+- **B — Data:** `data/synthetic/` and `data/step_3_expanded/` contain profiles, opportunities, relevance judgments and manifests. Each contains six profiles, twelve opportunities and 72 graded pairs.
+- **C — Configuration:** `src/protocol.json` and the expanded manifest document fixed weights, cutoffs and deterministic tie-breaking.
+- **D — Results:** `results/week_2/`, `results/week_3/`, `results/step_3/` and [expanded independent metrics](results/step_3_expanded/independent_metrics.csv).
+- **E — Validation:** Historical tests and validation records, plus [cutoff validation review](docs/step_3/validation_execution_review.md). Fresh Python regression execution remains pending.
+- **F — Code:** `src/career_methods.py`, `src/run_comparison.py`, `src/run_week3_evidence.py`, and `src/run_step3_expanded.py`.
+- **G — Milestones:** `docs/step_2/`, `docs/step_3/` and Git commit history.
+
+See the [final repository summary](docs/step_3/repository_update_summary.md). Development is closed within the documented evidence scope; original results and weights are preserved.
